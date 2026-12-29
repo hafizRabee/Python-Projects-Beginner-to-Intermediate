@@ -9,5 +9,7 @@ elif(operation=="*"):
     print(f"multiplication:{a*b}")
 elif(operation=="/"):
     print(f"division:{a/b}")
+elif(operation=="%"):
+    print(f"modulus:{a%b}")
 else:
-    print("enter +,-,/,*")
+    print("enter +,-,/,*,%")
