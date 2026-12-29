@@ -52,6 +52,7 @@ This repository contains 44 Python projects that I have developed while learning
 44. password-strength-checker
 45. QR Code Generator
 46. Typing-speed-test
+47. Fake-Data-Generator
 
 ## 🎯 Purpose
 
