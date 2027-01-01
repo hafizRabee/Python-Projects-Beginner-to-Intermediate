@@ -56,7 +56,7 @@ This repository contains 50 Python projects that I have developed while learning
 48. Url-Shortener
 49. Pangram-Checker
 50. Acronym-Maker
-51. Text-Binary
+51. Text-to-Binary
 
 ## 🎯 Purpose
 
