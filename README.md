@@ -2,7 +2,7 @@
 
 Welcome to my Python Beginner Projects repository!
 
-This repository contains 51 Python projects that I have developed while learning Python programming. Each project helps me strengthen my programming fundamentals, logical thinking, and problem-solving skills.
+This repository contains 52 Python projects that I have developed while learning Python programming. Each project helps me strengthen my programming fundamentals, logical thinking, and problem-solving skills.
 
 ## 📂 Projects
 
@@ -57,6 +57,7 @@ This repository contains 51 Python projects that I have developed while learning
 49. Pangram-Checker
 50. Acronym-Maker
 51. Text-to-Binary
+52. Password-Masker
 
 ## 🎯 Purpose
 
